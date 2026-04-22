@@ -21,7 +21,7 @@ export const staggerContainer: Variants = {
   }
 };
 
-export function AnimatedSection({ children, className }: { children: React.ReactNode, className?: string }) {
+export function AnimatedSection({ children, className }: { children?: React.ReactNode, className?: string }) {
   return (
     <motion.section
       initial="hidden"
@@ -35,7 +35,7 @@ export function AnimatedSection({ children, className }: { children: React.React
   );
 }
 
-export function AnimatedElement({ children, className }: { children: React.ReactNode, className?: string }) {
+export function AnimatedElement({ children, className }: { children?: React.ReactNode, className?: string }) {
   return (
     <motion.div variants={fadeUpVariant} className={className}>
       {children}
